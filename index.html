@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <form action="">
+            <input type="text" id="input" class="input" placeholder="0" readonly>
+        </form>
+        <div class="box">
+            <div class="boxes">
+                <button id="clear" class="red">C</button>
+                <button id="btn" class="span">%</button>
+                <button id="del" class="span">del</button>
+                <button id="btn" class="span">/</button>
+            </div>
+            <div class="boxes">
+                <button id="btn">7</button>
+                <button id="btn">8</button>
+                <button id="btn">0</button>
+                <button id="btn" class="span">*</button>
+            </div>
+            <div class="boxes">
+                <button id="btn">4</button>
+                <button id="btn">5</button>
+                <button id="btn">6</button>
+                <button id="btn" class="span">-</button>
+            </div>
+            <div class="boxes">
+                <button id="btn">1</button>
+                <button id="btn">2</button>
+                <button id="btn">3</button>
+                <button id="btn" class="span">+</button>
+            </div>
+            <div class="boxes">
+                <button id="btn">.</button>
+                <button id="btn">0</button>
+                <button class="bg span" onclick="evalu()">=</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./index.js"></script>
+    </body>
+    </html>
